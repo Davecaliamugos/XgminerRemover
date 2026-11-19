@@ -1,0 +1,16 @@
+# Generated logs and reports
+ScanAndClean_Report.txt
+removal_log.txt
+*.log
+
+# Windows temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.suo
+*.user
