@@ -120,4 +120,4 @@ This tool modifies Windows services, registry entries, and system directories (`
 
 ## License
 
-Distributed under the MIT License. Free for incident response, malware research, and remediation.
+Distributed under the MIT License. Free  for incident response, malware research, and remediation.
