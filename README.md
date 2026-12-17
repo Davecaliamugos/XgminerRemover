@@ -1,6 +1,6 @@
 # Universal XMRig & Wsvcz Trojan Eradicator v2.0
 
-An interactive, portable incident response and remediation tool for Windows 10/11 designed to detect, terminate, and permanently eradicate the polymorphic **XMRig / wsvcz / u[random]** cryptojacking trojan family.
+An interactive, portable incident  response and remediation tool for Windows 10/11 designed to detect, terminate, and permanently eradicate the polymorphic **XMRig / wsvcz / u[random]** cryptojacking trojan family.
 
 ---
 
@@ -108,6 +108,15 @@ Universal-Miner-Remover.bat /clearlogs
 - **Dependencies:** None (uses built-in Windows native components)
 
 ---
+
+## Disclaimer
+
+This tool modifies Windows services, registry entries, and system directories (`System32`). Always run a read-only check (`/audit` or option `[2]`) first, and only execute remediation on systems you own or are authorized to administer.
+
+## Contributors
+
+- [@Davecaliamugos](https://github.com/Davecaliamugos)
+- [@dmecampostudent](https://github.com/dmecampostudent)
 
 ## License
 
